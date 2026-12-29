@@ -1,6 +1,6 @@
 # Victor Pizarro
 
-**Naval Engineer · Data & Analytics Engineering · AI**
+**Data & Analytics Engineering · AI**
 
 I bring an engineering mindset to data: understand the system,
 build reliable pipelines and turn results into decisions.
