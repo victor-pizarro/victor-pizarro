@@ -31,7 +31,8 @@ jobs:
       - uses: stats-organization/github-readme-stats-action@v2
         with:
           card: pin
-          options: username=${{ github.repository_owner }}&repo=YOUR-REPO
+          options: username=${{ github.repository_owner }}&repo=Proyecto_Sharks_Attack
+
           path: profile/pin.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
